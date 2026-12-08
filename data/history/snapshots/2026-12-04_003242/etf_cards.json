@@ -1,0 +1,491 @@
+[
+  {
+    "ticker": "0050",
+    "name": "元大台灣50",
+    "color": "#4a9eff",
+    "tags": [
+      "市值型"
+    ],
+    "type": "passive",
+    "price": 91.65,
+    "price_date": "2026-12-07",
+    "date": "2026-12-04",
+    "aum": "0億",
+    "market_price": 91.65,
+    "nav": 91.32,
+    "premium_discount": 0.36,
+    "premium_discount_date": "2026-12-07",
+    "premium_discount_source": "etfinfo"
+  },
+  {
+    "ticker": "0056",
+    "name": "元大高股息",
+    "color": "#4adfb8",
+    "tags": [
+      "高股息型"
+    ],
+    "type": "passive",
+    "price": 46.57,
+    "price_date": "2026-12-07",
+    "date": "2026-12-04",
+    "aum": "0億",
+    "market_price": 46.57,
+    "nav": 46.27,
+    "premium_discount": 0.65,
+    "premium_discount_date": "2026-12-07",
+    "premium_discount_source": "etfinfo"
+  },
+  {
+    "ticker": "00878",
+    "name": "國泰永續高股息",
+    "color": "#a78bfa",
+    "tags": [
+      "高股息/ESG"
+    ],
+    "type": "passive",
+    "price": 28.38,
+    "price_date": "2026-12-07",
+    "date": "2026-12-04",
+    "aum": "0億",
+    "market_price": 28.38,
+    "nav": 28.3,
+    "premium_discount": 0.28,
+    "premium_discount_date": "2026-12-07",
+    "premium_discount_source": "etfinfo"
+  },
+  {
+    "ticker": "00919",
+    "name": "群益台灣精選高息",
+    "color": "#f472b6",
+    "tags": [
+      "高股息型",
+      "持股待補"
+    ],
+    "type": "passive",
+    "price": 27.19,
+    "price_date": "2026-12-07",
+    "date": "2026-12-04",
+    "aum": "0億",
+    "market_price": 27.19,
+    "nav": 27.06,
+    "premium_discount": 0.48,
+    "premium_discount_date": "2026-12-07",
+    "premium_discount_source": "etfinfo"
+  },
+  {
+    "ticker": "006208",
+    "name": "富邦台50",
+    "color": "#60a5fa",
+    "tags": [
+      "市值型",
+      "同0050"
+    ],
+    "type": "passive",
+    "price": 206.3,
+    "price_date": "2026-12-07",
+    "date": "2026-12-04",
+    "aum": "0億",
+    "market_price": 206.3,
+    "nav": 205.44,
+    "premium_discount": 0.42,
+    "premium_discount_date": "2026-12-07",
+    "premium_discount_source": "etfinfo"
+  },
+  {
+    "ticker": "00980A",
+    "name": "主動野村臺灣優選",
+    "color": "#2563eb",
+    "tags": [
+      "主動",
+      "成長型"
+    ],
+    "type": "active",
+    "price": 17.7,
+    "price_date": "2026-12-07",
+    "date": "2026-12-03",
+    "aum": "0億",
+    "market_price": 17.7,
+    "nav": 17.86,
+    "premium_discount": -0.9,
+    "premium_discount_date": "2026-12-07",
+    "premium_discount_source": "etfinfo"
+  },
+  {
+    "ticker": "00981A",
+    "name": "主動統一台股增長",
+    "color": "#34d399",
+    "tags": [
+      "台股型",
+      "主動"
+    ],
+    "type": "active",
+    "price": 21.3,
+    "price_date": "2026-12-07",
+    "date": "2026-12-04",
+    "aum": "0億",
+    "market_price": 21.3,
+    "nav": 21.54,
+    "premium_discount": -1.11,
+    "premium_discount_date": "2026-12-07",
+    "premium_discount_source": "etfinfo"
+  },
+  {
+    "ticker": "00982A",
+    "name": "主動群益台灣強棒",
+    "color": "#f87171",
+    "tags": [
+      "主動"
+    ],
+    "type": "active",
+    "price": 15.93,
+    "price_date": "2026-12-07",
+    "date": "2026-12-04",
+    "aum": "0億",
+    "market_price": 15.93,
+    "nav": 16.0,
+    "premium_discount": -0.44,
+    "premium_discount_date": "2026-12-07",
+    "premium_discount_source": "etfinfo"
+  },
+  {
+    "ticker": "00983A",
+    "name": "主動中信ARK創新",
+    "color": "#0ea5e9",
+    "tags": [
+      "主動",
+      "創新"
+    ],
+    "type": "active",
+    "price": 10.95,
+    "price_date": "2026-12-07",
+    "date": "2026-12-03",
+    "aum": "0億",
+    "market_price": 10.95,
+    "nav": 11.06,
+    "premium_discount": -0.99,
+    "premium_discount_date": "2026-12-07",
+    "premium_discount_source": "etfinfo"
+  },
+  {
+    "ticker": "00984A",
+    "name": "主動安聯台灣高息",
+    "color": "#16a34a",
+    "tags": [
+      "主動",
+      "高股息型"
+    ],
+    "type": "active",
+    "price": 12.02,
+    "price_date": "2026-12-07",
+    "date": "2026-12-03",
+    "aum": "0億",
+    "market_price": 12.02,
+    "nav": 12.06,
+    "premium_discount": -0.33,
+    "premium_discount_date": "2026-12-07",
+    "premium_discount_source": "etfinfo"
+  },
+  {
+    "ticker": "00985A",
+    "name": "主動野村台灣50",
+    "color": "#1d4ed8",
+    "tags": [
+      "主動",
+      "市值型"
+    ],
+    "type": "active",
+    "price": 16.91,
+    "price_date": "2026-12-07",
+    "date": "2026-12-03",
+    "aum": "0億",
+    "market_price": 16.91,
+    "nav": 17.03,
+    "premium_discount": -0.7,
+    "premium_discount_date": "2026-12-07",
+    "premium_discount_source": "etfinfo"
+  },
+  {
+    "ticker": "00986A",
+    "name": "主動台新龍頭成長",
+    "color": "#db2777",
+    "tags": [
+      "主動",
+      "成長型"
+    ],
+    "type": "active",
+    "price": 12.71,
+    "price_date": "2026-12-07",
+    "date": "2026-12-02",
+    "aum": "0億",
+    "market_price": 12.71,
+    "nav": 12.8,
+    "premium_discount": -0.74,
+    "premium_discount_date": "2026-12-07",
+    "premium_discount_source": "etfinfo"
+  },
+  {
+    "ticker": "00987A",
+    "name": "主動台新優勢成長",
+    "color": "#be123c",
+    "tags": [
+      "主動",
+      "成長型"
+    ],
+    "type": "active",
+    "price": 11.97,
+    "price_date": "2026-12-07",
+    "date": "2026-12-03",
+    "aum": "0億",
+    "market_price": 11.97,
+    "nav": 12.01,
+    "premium_discount": -0.33,
+    "premium_discount_date": "2026-12-07",
+    "premium_discount_source": "etfinfo"
+  },
+  {
+    "ticker": "00990A",
+    "name": "主動元大AI新經濟",
+    "color": "#7c3aed",
+    "tags": [
+      "主動",
+      "AI"
+    ],
+    "type": "active",
+    "price": 12.52,
+    "price_date": "2026-12-07",
+    "date": "2026-12-03",
+    "aum": "0億",
+    "market_price": 12.52,
+    "nav": 12.67,
+    "premium_discount": -1.18,
+    "premium_discount_date": "2026-12-07",
+    "premium_discount_source": "etfinfo"
+  },
+  {
+    "ticker": "00992A",
+    "name": "主動群益科技創新",
+    "color": "#818cf8",
+    "tags": [
+      "科技型",
+      "主動"
+    ],
+    "type": "active",
+    "price": 12.38,
+    "price_date": "2026-12-07",
+    "date": "2026-12-04",
+    "aum": "0億",
+    "market_price": 12.38,
+    "nav": 12.5,
+    "premium_discount": -0.96,
+    "premium_discount_date": "2026-12-07",
+    "premium_discount_source": "etfinfo"
+  },
+  {
+    "ticker": "00991A",
+    "name": "主動復華未來50",
+    "color": "#facc15",
+    "tags": [
+      "主動"
+    ],
+    "type": "active",
+    "price": 12.15,
+    "price_date": "2026-12-07",
+    "date": "2026-12-03",
+    "aum": "0億",
+    "market_price": 12.15,
+    "nav": 12.28,
+    "premium_discount": -1.06,
+    "premium_discount_date": "2026-12-07",
+    "premium_discount_source": "etfinfo"
+  },
+  {
+    "ticker": "00993A",
+    "name": "主動安聯台灣",
+    "color": "#15803d",
+    "tags": [
+      "主動",
+      "成長型"
+    ],
+    "type": "active",
+    "price": 9.48,
+    "price_date": "2026-12-07",
+    "date": "2026-12-03",
+    "aum": "0億",
+    "market_price": 9.48,
+    "nav": 9.53,
+    "premium_discount": -0.52,
+    "premium_discount_date": "2026-12-07",
+    "premium_discount_source": "etfinfo"
+  },
+  {
+    "ticker": "00994A",
+    "name": "主動第一金台股優",
+    "color": "#0891b2",
+    "tags": [
+      "主動",
+      "多因子"
+    ],
+    "type": "active",
+    "price": 12.0,
+    "price_date": "2026-12-07",
+    "date": "2026-12-03",
+    "aum": "0億",
+    "market_price": 12.0,
+    "nav": 12.06,
+    "premium_discount": -0.5,
+    "premium_discount_date": "2026-12-07",
+    "premium_discount_source": "etfinfo"
+  },
+  {
+    "ticker": "00995A",
+    "name": "主動中信台灣卓越",
+    "color": "#0284c7",
+    "tags": [
+      "主動",
+      "成長型"
+    ],
+    "type": "active",
+    "price": 12.05,
+    "price_date": "2026-12-07",
+    "date": "2026-12-04",
+    "aum": "0億",
+    "market_price": 12.05,
+    "nav": 12.12,
+    "premium_discount": -0.58,
+    "premium_discount_date": "2026-12-07",
+    "premium_discount_source": "etfinfo"
+  },
+  {
+    "ticker": "00996A",
+    "name": "主動兆豐台灣豐收",
+    "color": "#65a30d",
+    "tags": [
+      "主動",
+      "成長型"
+    ],
+    "type": "active",
+    "price": 9.52,
+    "price_date": "2026-12-07",
+    "date": "2026-12-04",
+    "aum": "0億",
+    "market_price": 9.52,
+    "nav": 9.59,
+    "premium_discount": -0.73,
+    "premium_discount_date": "2026-12-07",
+    "premium_discount_source": "etfinfo"
+  },
+  {
+    "ticker": "00998A",
+    "name": "主動復華金融股息",
+    "color": "#ca8a04",
+    "tags": [
+      "主動",
+      "股息型"
+    ],
+    "type": "active",
+    "price": 15.93,
+    "price_date": "2026-12-07",
+    "date": "2026-12-02",
+    "aum": "0億",
+    "market_price": 15.93,
+    "nav": 15.91,
+    "premium_discount": 0.13,
+    "premium_discount_date": "2026-12-07",
+    "premium_discount_source": "etfinfo"
+  },
+  {
+    "ticker": "00400A",
+    "name": "主動國泰動能高息",
+    "color": "#0d9488",
+    "tags": [
+      "主動",
+      "高股息型"
+    ],
+    "type": "active",
+    "price": 11.0,
+    "price_date": "2026-12-07",
+    "date": "2026-12-04",
+    "aum": "0億",
+    "market_price": 11.0,
+    "nav": 11.14,
+    "premium_discount": -1.26,
+    "premium_discount_date": "2026-12-07",
+    "premium_discount_source": "etfinfo"
+  },
+  {
+    "ticker": "00401A",
+    "name": "主動摩根台灣鑫收",
+    "color": "#9333ea",
+    "tags": [
+      "主動",
+      "高股息型"
+    ],
+    "type": "active",
+    "price": 11.09,
+    "price_date": "2026-12-07",
+    "date": "2026-12-04",
+    "aum": "0億",
+    "market_price": 11.09,
+    "nav": 11.12,
+    "premium_discount": -0.23,
+    "premium_discount_date": "2026-12-07",
+    "premium_discount_source": "etfinfo"
+  },
+  {
+    "ticker": "00403A",
+    "name": "主動統一升級50",
+    "color": "#14b8a6",
+    "tags": [
+      "主動",
+      "市值型"
+    ],
+    "type": "active",
+    "price": 7.87,
+    "price_date": "2026-12-07",
+    "date": "2026-12-04",
+    "aum": "0億",
+    "market_price": 7.87,
+    "nav": 7.94,
+    "premium_discount": -0.88,
+    "premium_discount_date": "2026-12-07",
+    "premium_discount_source": "etfinfo"
+  },
+  {
+    "ticker": "00404A",
+    "name": "主動聯博動能50",
+    "color": "#6366f1",
+    "tags": [
+      "主動",
+      "收益型"
+    ],
+    "type": "active",
+    "price": 7.72,
+    "price_date": "2026-12-07",
+    "date": "2026-12-04",
+    "aum": "0億",
+    "market_price": 7.72,
+    "nav": 7.724,
+    "premium_discount": -0.05,
+    "premium_discount_date": "2026-12-07",
+    "premium_discount_source": "etfinfo"
+  },
+  {
+    "ticker": "00405A",
+    "name": "主動富邦台灣龍耀",
+    "color": "#84cc16",
+    "tags": [
+      "主動",
+      "成長型"
+    ],
+    "type": "active",
+    "price": 6.37,
+    "price_date": "2026-12-07",
+    "date": "2026-12-04",
+    "aum": "0億",
+    "market_price": 6.37,
+    "nav": 6.42,
+    "premium_discount": -0.78,
+    "premium_discount_date": "2026-12-07",
+    "premium_discount_source": "etfinfo"
+  }
+]
