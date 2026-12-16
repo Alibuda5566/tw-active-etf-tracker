@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T08:41:22",
+  "updated_at": "2026-12-16T05:03:49",
   "data_date": "2026-12-15",
   "start_date": "2025-01-01",
   "return_modes": [
@@ -40377,7 +40377,7 @@
         "price_index": 67.037,
         "total_return_index": 67.037,
         "cash_dividend": 0.0,
-        "trading_volume": 83528735
+        "trading_volume": 86028735
       }
     ],
     "00404A": [
