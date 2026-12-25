@@ -1,6 +1,6 @@
 {
   "data_date": "2026-12-24",
-  "updated_at": "2026-12-24T17:46:18",
+  "updated_at": "2026-12-25T17:47:40",
   "source": "etfinfo",
   "formula": "(market_price / nav - 1) * 100",
   "etfs": [
