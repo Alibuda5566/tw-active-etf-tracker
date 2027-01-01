@@ -1,6 +1,6 @@
 {
   "data_date": "2026-12-31",
-  "updated_at": "2026-12-31T18:47:38",
+  "updated_at": "2027-01-01T18:53:14",
   "source": "etfinfo",
   "formula": "(market_price / nav - 1) * 100",
   "etfs": [
@@ -345,7 +345,7 @@
       "name": "主動聯博動能50",
       "date": "2026-12-31",
       "price": 7.55,
-      "nav": 7.5745,
+      "nav": 7.5741,
       "premium_discount": -0.32,
       "change": -0.02,
       "aum": 3570000000.0,

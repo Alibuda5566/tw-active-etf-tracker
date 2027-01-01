@@ -31,19 +31,19 @@
         "etf_ticker": "00991A",
         "etf_name": "主動復華未來50",
         "color": "#facc15",
-        "weight": 8.783,
+        "weight": 9.027,
         "capital_yi": 0,
         "shares": 1250000,
-        "date": "2026-12-29"
+        "date": "2026-12-31"
       },
       {
         "etf_ticker": "00992A",
         "etf_name": "主動群益科技創新",
         "color": "#818cf8",
-        "weight": 4.6739,
+        "weight": 4.6484,
         "capital_yi": 0,
         "shares": 471000,
-        "date": "2026-12-31"
+        "date": "2026-12-30"
       },
       {
         "etf_ticker": "00980A",
@@ -241,19 +241,19 @@
         "etf_ticker": "00991A",
         "etf_name": "主動復華未來50",
         "color": "#facc15",
-        "weight": 16.366,
+        "weight": 16.607,
         "capital_yi": 0,
         "shares": 4000000,
-        "date": "2026-12-29"
+        "date": "2026-12-31"
       },
       {
         "etf_ticker": "00992A",
         "etf_name": "主動群益科技創新",
         "color": "#818cf8",
-        "weight": 7.108,
+        "weight": 7.1898,
         "capital_yi": 0,
         "shares": 1246000,
-        "date": "2026-12-31"
+        "date": "2026-12-30"
       },
       {
         "etf_ticker": "00980A",
@@ -416,7 +416,7 @@
     "asset_type": "stock",
     "unit": "股",
     "etf_count": 19,
-    "max_weight": 9.606,
+    "max_weight": 9.436,
     "total_capital": 0,
     "total_shares": 20006225,
     "etfs": [
@@ -442,19 +442,19 @@
         "etf_ticker": "00991A",
         "etf_name": "主動復華未來50",
         "color": "#facc15",
-        "weight": 9.606,
+        "weight": 9.436,
         "capital_yi": 0,
         "shares": 1450000,
-        "date": "2026-12-29"
+        "date": "2026-12-31"
       },
       {
         "etf_ticker": "00992A",
         "etf_name": "主動群益科技創新",
         "color": "#818cf8",
-        "weight": 5.517,
+        "weight": 5.5901,
         "capital_yi": 0,
         "shares": 617000,
-        "date": "2026-12-31"
+        "date": "2026-12-30"
       },
       {
         "etf_ticker": "00980A",
@@ -625,19 +625,19 @@
         "etf_ticker": "00991A",
         "etf_name": "主動復華未來50",
         "color": "#facc15",
-        "weight": 4.772,
+        "weight": 4.736,
         "capital_yi": 0,
         "shares": 4800000,
-        "date": "2026-12-29"
+        "date": "2026-12-31"
       },
       {
         "etf_ticker": "00992A",
         "etf_name": "主動群益科技創新",
         "color": "#818cf8",
-        "weight": 1.0236,
+        "weight": 1.0295,
         "capital_yi": 0,
         "shares": 755000,
-        "date": "2026-12-31"
+        "date": "2026-12-30"
       },
       {
         "etf_ticker": "00980A",
@@ -782,7 +782,7 @@
     "asset_type": "stock",
     "unit": "股",
     "etf_count": 18,
-    "max_weight": 8.638,
+    "max_weight": 8.29,
     "total_capital": 0,
     "total_shares": 26070715,
     "etfs": [
@@ -808,19 +808,19 @@
         "etf_ticker": "00991A",
         "etf_name": "主動復華未來50",
         "color": "#facc15",
-        "weight": 8.638,
+        "weight": 8.29,
         "capital_yi": 0,
         "shares": 1800000,
-        "date": "2026-12-29"
+        "date": "2026-12-31"
       },
       {
         "etf_ticker": "00992A",
         "etf_name": "主動群益科技創新",
         "color": "#818cf8",
-        "weight": 5.8282,
+        "weight": 5.962,
         "capital_yi": 0,
         "shares": 921000,
-        "date": "2026-12-31"
+        "date": "2026-12-30"
       },
       {
         "etf_ticker": "00980A",
@@ -956,7 +956,7 @@
     "asset_type": "stock",
     "unit": "股",
     "etf_count": 18,
-    "max_weight": 6.742,
+    "max_weight": 7.022,
     "total_capital": 0,
     "total_shares": 86795024,
     "etfs": [
@@ -982,19 +982,19 @@
         "etf_ticker": "00991A",
         "etf_name": "主動復華未來50",
         "color": "#facc15",
-        "weight": 6.742,
+        "weight": 7.022,
         "capital_yi": 0,
         "shares": 5800000,
-        "date": "2026-12-29"
+        "date": "2026-12-31"
       },
       {
         "etf_ticker": "00992A",
         "etf_name": "主動群益科技創新",
         "color": "#818cf8",
-        "weight": 4.4768,
+        "weight": 4.5049,
         "capital_yi": 0,
         "shares": 2691000,
-        "date": "2026-12-31"
+        "date": "2026-12-30"
       },
       {
         "etf_ticker": "00980A",
@@ -1156,10 +1156,10 @@
         "etf_ticker": "00992A",
         "etf_name": "主動群益科技創新",
         "color": "#818cf8",
-        "weight": 4.5534,
+        "weight": 4.583,
         "capital_yi": 0,
         "shares": 252000,
-        "date": "2026-12-31"
+        "date": "2026-12-30"
       },
       {
         "etf_ticker": "00980A",
@@ -1324,16 +1324,16 @@
         "weight": 5.061,
         "capital_yi": 0,
         "shares": 480000,
-        "date": "2026-12-29"
+        "date": "2026-12-31"
       },
       {
         "etf_ticker": "00992A",
         "etf_name": "主動群益科技創新",
         "color": "#818cf8",
-        "weight": 2.3324,
+        "weight": 2.3791,
         "capital_yi": 0,
         "shares": 161000,
-        "date": "2026-12-31"
+        "date": "2026-12-30"
       },
       {
         "etf_ticker": "00980A",
@@ -1507,16 +1507,16 @@
         "weight": 0.003,
         "capital_yi": 0,
         "shares": 1000,
-        "date": "2026-12-29"
+        "date": "2026-12-31"
       },
       {
         "etf_ticker": "00992A",
         "etf_name": "主動群益科技創新",
         "color": "#818cf8",
-        "weight": 1.8474,
+        "weight": 1.929,
         "capital_yi": 0,
         "shares": 440675,
-        "date": "2026-12-31"
+        "date": "2026-12-30"
       },
       {
         "etf_ticker": "00980A",
@@ -1660,19 +1660,19 @@
         "etf_ticker": "00991A",
         "etf_name": "主動復華未來50",
         "color": "#facc15",
-        "weight": 4.741,
+        "weight": 5.25,
         "capital_yi": 0,
         "shares": 1450000,
-        "date": "2026-12-29"
+        "date": "2026-12-31"
       },
       {
         "etf_ticker": "00992A",
         "etf_name": "主動群益科技創新",
         "color": "#818cf8",
-        "weight": 6.7411,
+        "weight": 6.1292,
         "capital_yi": 0,
         "shares": 1355000,
-        "date": "2026-12-31"
+        "date": "2026-12-30"
       },
       {
         "etf_ticker": "00980A",
@@ -1825,19 +1825,19 @@
         "etf_ticker": "00991A",
         "etf_name": "主動復華未來50",
         "color": "#facc15",
-        "weight": 2.992,
+        "weight": 2.935,
         "capital_yi": 0,
         "shares": 500000,
-        "date": "2026-12-29"
+        "date": "2026-12-31"
       },
       {
         "etf_ticker": "00992A",
         "etf_name": "主動群益科技創新",
         "color": "#818cf8",
-        "weight": 2.936,
+        "weight": 2.955,
         "capital_yi": 0,
         "shares": 364000,
-        "date": "2026-12-31"
+        "date": "2026-12-30"
       },
       {
         "etf_ticker": "00980A",
@@ -1975,7 +1975,7 @@
         "weight": 0.002,
         "capital_yi": 0,
         "shares": 5000,
-        "date": "2026-12-29"
+        "date": "2026-12-31"
       },
       {
         "etf_ticker": "00980A",
@@ -2102,7 +2102,7 @@
     "asset_type": "stock",
     "unit": "股",
     "etf_count": 15,
-    "max_weight": 4.7838,
+    "max_weight": 4.624,
     "total_capital": 0,
     "total_shares": 4574427,
     "etfs": [
@@ -2119,10 +2119,10 @@
         "etf_ticker": "00992A",
         "etf_name": "主動群益科技創新",
         "color": "#818cf8",
-        "weight": 4.7838,
+        "weight": 4.624,
         "capital_yi": 0,
         "shares": 414000,
-        "date": "2026-12-31"
+        "date": "2026-12-30"
       },
       {
         "etf_ticker": "00980A",
@@ -2249,7 +2249,7 @@
     "asset_type": "stock",
     "unit": "股",
     "etf_count": 14,
-    "max_weight": 6.788,
+    "max_weight": 6.585,
     "total_capital": 0,
     "total_shares": 3262196,
     "etfs": [
@@ -2266,19 +2266,19 @@
         "etf_ticker": "00991A",
         "etf_name": "主動復華未來50",
         "color": "#facc15",
-        "weight": 6.788,
+        "weight": 6.585,
         "capital_yi": 0,
         "shares": 550000,
-        "date": "2026-12-29"
+        "date": "2026-12-31"
       },
       {
         "etf_ticker": "00992A",
         "etf_name": "主動群益科技創新",
         "color": "#818cf8",
-        "weight": 3.981,
+        "weight": 4.0127,
         "capital_yi": 0,
         "shares": 242000,
-        "date": "2026-12-31"
+        "date": "2026-12-30"
       },
       {
         "etf_ticker": "00980A",
@@ -2416,16 +2416,16 @@
         "weight": 0.002,
         "capital_yi": 0,
         "shares": 7000,
-        "date": "2026-12-29"
+        "date": "2026-12-31"
       },
       {
         "etf_ticker": "00992A",
         "etf_name": "主動群益科技創新",
         "color": "#818cf8",
-        "weight": 1.0194,
+        "weight": 1.0125,
         "capital_yi": 0,
         "shares": 2553000,
-        "date": "2026-12-31"
+        "date": "2026-12-30"
       },
       {
         "etf_ticker": "00980A",
@@ -2525,7 +2525,7 @@
     "asset_type": "stock",
     "unit": "股",
     "etf_count": 14,
-    "max_weight": 5.8503,
+    "max_weight": 5.8496,
     "total_capital": 0,
     "total_shares": 6035000,
     "etfs": [
@@ -2551,10 +2551,10 @@
         "etf_ticker": "00992A",
         "etf_name": "主動群益科技創新",
         "color": "#818cf8",
-        "weight": 5.8503,
+        "weight": 5.8496,
         "capital_yi": 0,
         "shares": 1743000,
-        "date": "2026-12-31"
+        "date": "2026-12-30"
       },
       {
         "etf_ticker": "00980A",
@@ -2663,7 +2663,7 @@
     "asset_type": "stock",
     "unit": "股",
     "etf_count": 13,
-    "max_weight": 5.449,
+    "max_weight": 5.257,
     "total_capital": 0,
     "total_shares": 366349162,
     "etfs": [
@@ -2671,19 +2671,19 @@
         "etf_ticker": "00991A",
         "etf_name": "主動復華未來50",
         "color": "#facc15",
-        "weight": 5.449,
+        "weight": 5.257,
         "capital_yi": 0,
         "shares": 15000000,
-        "date": "2026-12-29"
+        "date": "2026-12-31"
       },
       {
         "etf_ticker": "00992A",
         "etf_name": "主動群益科技創新",
         "color": "#818cf8",
-        "weight": 2.5258,
+        "weight": 2.6995,
         "capital_yi": 0,
         "shares": 5245000,
-        "date": "2026-12-31"
+        "date": "2026-12-30"
       },
       {
         "etf_ticker": "00980A",
@@ -2941,7 +2941,7 @@
         "weight": 0.002,
         "capital_yi": 0,
         "shares": 1000,
-        "date": "2026-12-29"
+        "date": "2026-12-31"
       },
       {
         "etf_ticker": "00980A",
@@ -3067,19 +3067,19 @@
         "etf_ticker": "00991A",
         "etf_name": "主動復華未來50",
         "color": "#facc15",
-        "weight": 1.041,
+        "weight": 1.005,
         "capital_yi": 0,
         "shares": 650000,
-        "date": "2026-12-29"
+        "date": "2026-12-31"
       },
       {
         "etf_ticker": "00992A",
         "etf_name": "主動群益科技創新",
         "color": "#818cf8",
-        "weight": 0.9691,
+        "weight": 0.9738,
         "capital_yi": 0,
         "shares": 456000,
-        "date": "2026-12-31"
+        "date": "2026-12-30"
       },
       {
         "etf_ticker": "00993A",
@@ -3181,7 +3181,7 @@
     "etf_count": 13,
     "max_weight": 4.73,
     "total_capital": 0,
-    "total_shares": 33178396,
+    "total_shares": 33288396,
     "etfs": [
       {
         "etf_ticker": "00982A",
@@ -3196,19 +3196,19 @@
         "etf_ticker": "00991A",
         "etf_name": "主動復華未來50",
         "color": "#facc15",
-        "weight": 0.239,
+        "weight": 0.347,
         "capital_yi": 0,
-        "shares": 250000,
-        "date": "2026-12-29"
+        "shares": 360000,
+        "date": "2026-12-31"
       },
       {
         "etf_ticker": "00992A",
         "etf_name": "主動群益科技創新",
         "color": "#818cf8",
-        "weight": 1.3385,
+        "weight": 1.3397,
         "capital_yi": 0,
         "shares": 1010000,
-        "date": "2026-12-31"
+        "date": "2026-12-30"
       },
       {
         "etf_ticker": "00980A",
@@ -3328,7 +3328,7 @@
         "weight": 0.002,
         "capital_yi": 0,
         "shares": 4000,
-        "date": "2026-12-29"
+        "date": "2026-12-31"
       },
       {
         "etf_ticker": "00980A",
@@ -3445,19 +3445,19 @@
         "etf_ticker": "00991A",
         "etf_name": "主動復華未來50",
         "color": "#facc15",
-        "weight": 3.354,
+        "weight": 3.36,
         "capital_yi": 0,
         "shares": 175500,
-        "date": "2026-12-29"
+        "date": "2026-12-31"
       },
       {
         "etf_ticker": "00992A",
         "etf_name": "主動群益科技創新",
         "color": "#818cf8",
-        "weight": 2.1572,
+        "weight": 2.1156,
         "capital_yi": 0,
         "shares": 82000,
-        "date": "2026-12-31"
+        "date": "2026-12-30"
       },
       {
         "etf_ticker": "00980A",
@@ -3679,7 +3679,7 @@
         "weight": 0.002,
         "capital_yi": 0,
         "shares": 9000,
-        "date": "2026-12-29"
+        "date": "2026-12-31"
       },
       {
         "etf_ticker": "00984A",
@@ -3772,16 +3772,16 @@
     "etf_count": 11,
     "max_weight": 3.1138,
     "total_capital": 0,
-    "total_shares": 164790288,
+    "total_shares": 164864288,
     "etfs": [
       {
         "etf_ticker": "00992A",
         "etf_name": "主動群益科技創新",
         "color": "#818cf8",
-        "weight": 1.0554,
+        "weight": 1.1302,
         "capital_yi": 0,
-        "shares": 1984000,
-        "date": "2026-12-31"
+        "shares": 2058000,
+        "date": "2026-12-30"
       },
       {
         "etf_ticker": "00980A",
@@ -3983,9 +3983,9 @@
     "asset_type": "stock",
     "unit": "股",
     "etf_count": 10,
-    "max_weight": 2.18,
+    "max_weight": 2.297,
     "total_capital": 0,
-    "total_shares": 18916336,
+    "total_shares": 19416336,
     "etfs": [
       {
         "etf_ticker": "00981A",
@@ -4000,19 +4000,19 @@
         "etf_ticker": "00991A",
         "etf_name": "主動復華未來50",
         "color": "#facc15",
-        "weight": 2.18,
+        "weight": 2.297,
         "capital_yi": 0,
-        "shares": 6000000,
-        "date": "2026-12-29"
+        "shares": 6500000,
+        "date": "2026-12-31"
       },
       {
         "etf_ticker": "00992A",
         "etf_name": "主動群益科技創新",
         "color": "#818cf8",
-        "weight": 0.9225,
+        "weight": 0.9375,
         "capital_yi": 0,
         "shares": 1900000,
-        "date": "2026-12-31"
+        "date": "2026-12-30"
       },
       {
         "etf_ticker": "00984A",
@@ -4093,10 +4093,10 @@
         "etf_ticker": "00992A",
         "etf_name": "主動群益科技創新",
         "color": "#818cf8",
-        "weight": 0.4378,
+        "weight": 0.4372,
         "capital_yi": 0,
         "shares": 206000,
-        "date": "2026-12-31"
+        "date": "2026-12-30"
       },
       {
         "etf_ticker": "00984A",
@@ -4198,16 +4198,16 @@
         "weight": 0.001,
         "capital_yi": 0,
         "shares": 1000,
-        "date": "2026-12-29"
+        "date": "2026-12-31"
       },
       {
         "etf_ticker": "00992A",
         "etf_name": "主動群益科技創新",
         "color": "#818cf8",
-        "weight": 0.4699,
+        "weight": 0.4888,
         "capital_yi": 0,
         "shares": 650000,
-        "date": "2026-12-31"
+        "date": "2026-12-30"
       },
       {
         "etf_ticker": "00980A",
@@ -4291,16 +4291,16 @@
     "etf_count": 10,
     "max_weight": 6.4942,
     "total_capital": 0,
-    "total_shares": 279979783,
+    "total_shares": 280099783,
     "etfs": [
       {
         "etf_ticker": "00991A",
         "etf_name": "主動復華未來50",
         "color": "#facc15",
-        "weight": 0.299,
+        "weight": 0.377,
         "capital_yi": 0,
-        "shares": 600000,
-        "date": "2026-12-29"
+        "shares": 720000,
+        "date": "2026-12-31"
       },
       {
         "etf_ticker": "00984A",
@@ -4411,7 +4411,7 @@
         "weight": 0.001,
         "capital_yi": 0,
         "shares": 9360,
-        "date": "2026-12-29"
+        "date": "2026-12-31"
       },
       {
         "etf_ticker": "00984A",
@@ -4612,10 +4612,10 @@
         "etf_ticker": "00992A",
         "etf_name": "主動群益科技創新",
         "color": "#818cf8",
-        "weight": 3.8504,
+        "weight": 3.8063,
         "capital_yi": 0,
         "shares": 366000,
-        "date": "2026-12-31"
+        "date": "2026-12-30"
       },
       {
         "etf_ticker": "00985A",
@@ -4816,10 +4816,10 @@
         "etf_ticker": "00992A",
         "etf_name": "主動群益科技創新",
         "color": "#818cf8",
-        "weight": 1.7101,
+        "weight": 1.7099,
         "capital_yi": 0,
         "shares": 1098000,
-        "date": "2026-12-31"
+        "date": "2026-12-30"
       },
       {
         "etf_ticker": "00984A",
@@ -5089,7 +5089,7 @@
         "weight": 0.002,
         "capital_yi": 0,
         "shares": 9000,
-        "date": "2026-12-29"
+        "date": "2026-12-31"
       },
       {
         "etf_ticker": "00984A",
@@ -5281,10 +5281,10 @@
         "etf_ticker": "00992A",
         "etf_name": "主動群益科技創新",
         "color": "#818cf8",
-        "weight": 0.8186,
+        "weight": 0.8131,
         "capital_yi": 0,
         "shares": 2057000,
-        "date": "2026-12-31"
+        "date": "2026-12-30"
       },
       {
         "etf_ticker": "00980A",
@@ -5374,10 +5374,10 @@
         "etf_ticker": "00992A",
         "etf_name": "主動群益科技創新",
         "color": "#818cf8",
-        "weight": 2.4276,
+        "weight": 2.3639,
         "capital_yi": 0,
         "shares": 598000,
-        "date": "2026-12-31"
+        "date": "2026-12-30"
       },
       {
         "etf_ticker": "00985A",
@@ -5554,7 +5554,7 @@
         "weight": 0.0,
         "capital_yi": 0,
         "shares": 1000,
-        "date": "2026-12-29"
+        "date": "2026-12-31"
       },
       {
         "etf_ticker": "00984A",
@@ -5638,7 +5638,7 @@
         "weight": 0.0,
         "capital_yi": 0,
         "shares": 1000,
-        "date": "2026-12-29"
+        "date": "2026-12-31"
       },
       {
         "etf_ticker": "00984A",
@@ -5737,10 +5737,10 @@
         "etf_ticker": "00992A",
         "etf_name": "主動群益科技創新",
         "color": "#818cf8",
-        "weight": 0.6691,
+        "weight": 0.6884,
         "capital_yi": 0,
         "shares": 917000,
-        "date": "2026-12-31"
+        "date": "2026-12-30"
       },
       {
         "etf_ticker": "00984A",
@@ -5806,7 +5806,7 @@
         "weight": 0.0,
         "capital_yi": 0,
         "shares": 8000,
-        "date": "2026-12-29"
+        "date": "2026-12-31"
       },
       {
         "etf_ticker": "00401A",
@@ -5890,7 +5890,7 @@
         "weight": 0.0,
         "capital_yi": 0,
         "shares": 1000,
-        "date": "2026-12-29"
+        "date": "2026-12-31"
       },
       {
         "etf_ticker": "00984A",
@@ -5983,7 +5983,7 @@
         "weight": 0.003,
         "capital_yi": 0,
         "shares": 1000,
-        "date": "2026-12-29"
+        "date": "2026-12-31"
       },
       {
         "etf_ticker": "00984A",
@@ -6055,10 +6055,10 @@
         "etf_ticker": "00992A",
         "etf_name": "主動群益科技創新",
         "color": "#818cf8",
-        "weight": 0.3016,
+        "weight": 0.3123,
         "capital_yi": 0,
         "shares": 1160000,
-        "date": "2026-12-31"
+        "date": "2026-12-30"
       },
       {
         "etf_ticker": "00980A",
@@ -6358,7 +6358,7 @@
         "weight": 0.0,
         "capital_yi": 0,
         "shares": 311,
-        "date": "2026-12-29"
+        "date": "2026-12-31"
       },
       {
         "etf_ticker": "00400A",
@@ -6433,7 +6433,7 @@
         "weight": 0.0,
         "capital_yi": 0,
         "shares": 1000,
-        "date": "2026-12-29"
+        "date": "2026-12-31"
       },
       {
         "etf_ticker": "00984A",
@@ -6505,10 +6505,10 @@
         "etf_ticker": "00992A",
         "etf_name": "主動群益科技創新",
         "color": "#818cf8",
-        "weight": 1.0832,
+        "weight": 1.1068,
         "capital_yi": 0,
         "shares": 298000,
-        "date": "2026-12-31"
+        "date": "2026-12-30"
       },
       {
         "etf_ticker": "00980A",
@@ -6572,7 +6572,7 @@
     "asset_type": "stock",
     "unit": "股",
     "etf_count": 7,
-    "max_weight": 3.79,
+    "max_weight": 3.799,
     "total_capital": 0,
     "total_shares": 9724013,
     "etfs": [
@@ -6580,19 +6580,19 @@
         "etf_ticker": "00991A",
         "etf_name": "主動復華未來50",
         "color": "#facc15",
-        "weight": 3.743,
+        "weight": 3.799,
         "capital_yi": 0,
         "shares": 5000000,
-        "date": "2026-12-29"
+        "date": "2026-12-31"
       },
       {
         "etf_ticker": "00992A",
         "etf_name": "主動群益科技創新",
         "color": "#818cf8",
-        "weight": 1.3928,
+        "weight": 1.3997,
         "capital_yi": 0,
         "shares": 1334013,
-        "date": "2026-12-31"
+        "date": "2026-12-30"
       },
       {
         "etf_ticker": "00980A",
@@ -6649,7 +6649,7 @@
     "etf_count": 7,
     "max_weight": 3.52,
     "total_capital": 0,
-    "total_shares": 742000,
+    "total_shares": 762000,
     "etfs": [
       {
         "etf_ticker": "00982A",
@@ -6664,10 +6664,10 @@
         "etf_ticker": "00991A",
         "etf_name": "主動復華未來50",
         "color": "#facc15",
-        "weight": 3.124,
+        "weight": 3.35,
         "capital_yi": 0,
-        "shares": 410000,
-        "date": "2026-12-29"
+        "shares": 430000,
+        "date": "2026-12-31"
       },
       {
         "etf_ticker": "00980A",
@@ -6892,7 +6892,7 @@
         "weight": 0.002,
         "capital_yi": 0,
         "shares": 8000,
-        "date": "2026-12-29"
+        "date": "2026-12-31"
       },
       {
         "etf_ticker": "00400A",
@@ -6964,10 +6964,10 @@
         "etf_ticker": "00992A",
         "etf_name": "主動群益科技創新",
         "color": "#818cf8",
-        "weight": 0.6467,
+        "weight": 0.6636,
         "capital_yi": 0,
         "shares": 579000,
-        "date": "2026-12-31"
+        "date": "2026-12-30"
       },
       {
         "etf_ticker": "00980A",
@@ -7099,25 +7099,25 @@
     "etf_count": 7,
     "max_weight": 3.14,
     "total_capital": 0,
-    "total_shares": 14117122,
+    "total_shares": 13717122,
     "etfs": [
       {
         "etf_ticker": "00991A",
         "etf_name": "主動復華未來50",
         "color": "#facc15",
-        "weight": 2.764,
+        "weight": 2.339,
         "capital_yi": 0,
-        "shares": 2900000,
-        "date": "2026-12-29"
+        "shares": 2500000,
+        "date": "2026-12-31"
       },
       {
         "etf_ticker": "00992A",
         "etf_name": "主動群益科技創新",
         "color": "#818cf8",
-        "weight": 1.4873,
+        "weight": 1.5071,
         "capital_yi": 0,
         "shares": 1157000,
-        "date": "2026-12-31"
+        "date": "2026-12-30"
       },
       {
         "etf_ticker": "00980A",
@@ -7240,7 +7240,7 @@
     "etf_count": 6,
     "max_weight": 2.9,
     "total_capital": 0,
-    "total_shares": 530470808,
+    "total_shares": 531470808,
     "etfs": [
       {
         "etf_ticker": "00981A",
@@ -7255,10 +7255,10 @@
         "etf_ticker": "00991A",
         "etf_name": "主動復華未來50",
         "color": "#facc15",
-        "weight": 0.264,
+        "weight": 0.377,
         "capital_yi": 0,
-        "shares": 3000000,
-        "date": "2026-12-29"
+        "shares": 4000000,
+        "date": "2026-12-31"
       },
       {
         "etf_ticker": "00984A",
@@ -7504,16 +7504,16 @@
     "etf_count": 6,
     "max_weight": 3.01,
     "total_capital": 0,
-    "total_shares": 932000,
+    "total_shares": 972000,
     "etfs": [
       {
         "etf_ticker": "00991A",
         "etf_name": "主動復華未來50",
         "color": "#facc15",
-        "weight": 0.297,
+        "weight": 0.359,
         "capital_yi": 0,
-        "shares": 190000,
-        "date": "2026-12-29"
+        "shares": 230000,
+        "date": "2026-12-31"
       },
       {
         "etf_ticker": "00980A",
@@ -7594,10 +7594,10 @@
         "etf_ticker": "00992A",
         "etf_name": "主動群益科技創新",
         "color": "#818cf8",
-        "weight": 0.7806,
+        "weight": 0.7819,
         "capital_yi": 0,
         "shares": 533000,
-        "date": "2026-12-31"
+        "date": "2026-12-30"
       },
       {
         "etf_ticker": "00980A",
@@ -7768,7 +7768,7 @@
         "weight": 0.001,
         "capital_yi": 0,
         "shares": 8090,
-        "date": "2026-12-29"
+        "date": "2026-12-31"
       },
       {
         "etf_ticker": "00984A",
@@ -8107,10 +8107,10 @@
         "etf_ticker": "00992A",
         "etf_name": "主動群益科技創新",
         "color": "#818cf8",
-        "weight": 0.4993,
+        "weight": 0.4884,
         "capital_yi": 0,
         "shares": 102000,
-        "date": "2026-12-31"
+        "date": "2026-12-30"
       },
       {
         "etf_ticker": "00980A",
@@ -8164,10 +8164,10 @@
         "etf_ticker": "00991A",
         "etf_name": "主動復華未來50",
         "color": "#facc15",
-        "weight": 0.194,
+        "weight": 0.202,
         "capital_yi": 0,
         "shares": 270000,
-        "date": "2026-12-29"
+        "date": "2026-12-31"
       },
       {
         "etf_ticker": "00984A",
@@ -8212,10 +8212,10 @@
         "etf_ticker": "00991A",
         "etf_name": "主動復華未來50",
         "color": "#facc15",
-        "weight": 0.216,
+        "weight": 0.221,
         "capital_yi": 0,
         "shares": 400000,
-        "date": "2026-12-29"
+        "date": "2026-12-31"
       },
       {
         "etf_ticker": "00400A",
@@ -8396,27 +8396,27 @@
     "asset_type": "stock",
     "unit": "股",
     "etf_count": 4,
-    "max_weight": 1.9227,
+    "max_weight": 1.9184,
     "total_capital": 0,
-    "total_shares": 1047000,
+    "total_shares": 1097000,
     "etfs": [
       {
         "etf_ticker": "00991A",
         "etf_name": "主動復華未來50",
         "color": "#facc15",
-        "weight": 0.271,
+        "weight": 0.365,
         "capital_yi": 0,
-        "shares": 150000,
-        "date": "2026-12-29"
+        "shares": 200000,
+        "date": "2026-12-31"
       },
       {
         "etf_ticker": "00992A",
         "etf_name": "主動群益科技創新",
         "color": "#818cf8",
-        "weight": 1.9227,
+        "weight": 1.9184,
         "capital_yi": 0,
         "shares": 766000,
-        "date": "2026-12-31"
+        "date": "2026-12-30"
       },
       {
         "etf_ticker": "00984A",
@@ -8926,7 +8926,7 @@
         "weight": 0.0,
         "capital_yi": 0,
         "shares": 1000,
-        "date": "2026-12-29"
+        "date": "2026-12-31"
       },
       {
         "etf_ticker": "0056",
@@ -8965,7 +8965,7 @@
         "weight": 0.0,
         "capital_yi": 0,
         "shares": 1000,
-        "date": "2026-12-29"
+        "date": "2026-12-31"
       },
       {
         "etf_ticker": "00984A",
@@ -9004,7 +9004,7 @@
         "weight": 0.0,
         "capital_yi": 0,
         "shares": 1000,
-        "date": "2026-12-29"
+        "date": "2026-12-31"
       },
       {
         "etf_ticker": "00985A",
@@ -9043,7 +9043,7 @@
         "weight": 0.0,
         "capital_yi": 0,
         "shares": 1000,
-        "date": "2026-12-29"
+        "date": "2026-12-31"
       },
       {
         "etf_ticker": "00401A",
@@ -9082,7 +9082,7 @@
         "weight": 0.0,
         "capital_yi": 0,
         "shares": 1000,
-        "date": "2026-12-29"
+        "date": "2026-12-31"
       },
       {
         "etf_ticker": "00401A",
@@ -9205,10 +9205,10 @@
         "etf_ticker": "00992A",
         "etf_name": "主動群益科技創新",
         "color": "#818cf8",
-        "weight": 0.6137,
+        "weight": 0.5773,
         "capital_yi": 0,
         "shares": 351000,
-        "date": "2026-12-31"
+        "date": "2026-12-30"
       },
       {
         "etf_ticker": "00993A",
@@ -10070,7 +10070,7 @@
     "asset_type": "stock",
     "unit": "股",
     "etf_count": 2,
-    "max_weight": 0.318,
+    "max_weight": 0.3194,
     "total_capital": 0,
     "total_shares": 2187000,
     "etfs": [
@@ -10087,10 +10087,10 @@
         "etf_ticker": "00992A",
         "etf_name": "主動群益科技創新",
         "color": "#818cf8",
-        "weight": 0.318,
+        "weight": 0.3194,
         "capital_yi": 0,
         "shares": 1075000,
-        "date": "2026-12-31"
+        "date": "2026-12-30"
       }
     ]
   },
@@ -10215,36 +10215,6 @@
     ]
   },
   {
-    "ticker": "2464",
-    "name": "盟立",
-    "asset_type": "stock",
-    "unit": "股",
-    "etf_count": 2,
-    "max_weight": 1.16,
-    "total_capital": 0,
-    "total_shares": 2551000,
-    "etfs": [
-      {
-        "etf_ticker": "00992A",
-        "etf_name": "主動群益科技創新",
-        "color": "#818cf8",
-        "weight": 1.1314,
-        "capital_yi": 0,
-        "shares": 2055000,
-        "date": "2026-12-31"
-      },
-      {
-        "etf_ticker": "00984A",
-        "etf_name": "主動安聯台灣高息",
-        "color": "#16a34a",
-        "weight": 1.16,
-        "capital_yi": 0,
-        "shares": 496000,
-        "date": "2026-12-30"
-      }
-    ]
-  },
-  {
     "ticker": "2542",
     "name": "興富發建",
     "asset_type": "stock",
@@ -10252,16 +10222,16 @@
     "etf_count": 2,
     "max_weight": 0.635,
     "total_capital": 0,
-    "total_shares": 100980000,
+    "total_shares": 98880000,
     "etfs": [
       {
         "etf_ticker": "00991A",
         "etf_name": "主動復華未來50",
         "color": "#facc15",
-        "weight": 0.18,
+        "weight": 0.028,
         "capital_yi": 0,
-        "shares": 2500000,
-        "date": "2026-12-29"
+        "shares": 400000,
+        "date": "2026-12-31"
       },
       {
         "etf_ticker": "00919",
@@ -10441,7 +10411,7 @@
         "weight": 0.001,
         "capital_yi": 0,
         "shares": 9000,
-        "date": "2026-12-29"
+        "date": "2026-12-31"
       },
       {
         "etf_ticker": "00919",
@@ -10460,7 +10430,7 @@
     "asset_type": "stock",
     "unit": "股",
     "etf_count": 2,
-    "max_weight": 1.3983,
+    "max_weight": 1.4229,
     "total_capital": 0,
     "total_shares": 2081000,
     "etfs": [
@@ -10468,10 +10438,10 @@
         "etf_ticker": "00992A",
         "etf_name": "主動群益科技創新",
         "color": "#818cf8",
-        "weight": 1.3983,
+        "weight": 1.4229,
         "capital_yi": 0,
         "shares": 1700000,
-        "date": "2026-12-31"
+        "date": "2026-12-30"
       },
       {
         "etf_ticker": "00980A",
@@ -11060,7 +11030,7 @@
     "asset_type": "stock",
     "unit": "股",
     "etf_count": 2,
-    "max_weight": 0.9905,
+    "max_weight": 0.9833,
     "total_capital": 0,
     "total_shares": 2061253,
     "etfs": [
@@ -11068,10 +11038,10 @@
         "etf_ticker": "00992A",
         "etf_name": "主動群益科技創新",
         "color": "#818cf8",
-        "weight": 0.9905,
+        "weight": 0.9833,
         "capital_yi": 0,
         "shares": 1769253,
-        "date": "2026-12-31"
+        "date": "2026-12-30"
       },
       {
         "etf_ticker": "00984A",
@@ -11128,10 +11098,10 @@
         "etf_ticker": "00992A",
         "etf_name": "主動群益科技創新",
         "color": "#818cf8",
-        "weight": 0.5235,
+        "weight": 0.527,
         "capital_yi": 0,
         "shares": 450000,
-        "date": "2026-12-31"
+        "date": "2026-12-30"
       },
       {
         "etf_ticker": "00996A",
@@ -11210,7 +11180,7 @@
     "asset_type": "stock",
     "unit": "股",
     "etf_count": 2,
-    "max_weight": 1.429,
+    "max_weight": 1.426,
     "total_capital": 0,
     "total_shares": 5532,
     "etfs": [
@@ -11227,10 +11197,10 @@
         "etf_ticker": "00998A",
         "etf_name": "主動復華金融股息",
         "color": "#ca8a04",
-        "weight": 1.429,
+        "weight": 1.426,
         "capital_yi": 0,
         "shares": 5400,
-        "date": "2026-12-28"
+        "date": "2026-12-30"
       }
     ]
   },
@@ -11300,9 +11270,9 @@
     "asset_type": "stock",
     "unit": "股",
     "etf_count": 2,
-    "max_weight": 2.382,
+    "max_weight": 2.048,
     "total_capital": 0,
-    "total_shares": 15800,
+    "total_shares": 13800,
     "etfs": [
       {
         "etf_ticker": "00986A",
@@ -11317,10 +11287,10 @@
         "etf_ticker": "00998A",
         "etf_name": "主動復華金融股息",
         "color": "#ca8a04",
-        "weight": 2.382,
+        "weight": 2.048,
         "capital_yi": 0,
-        "shares": 15000,
-        "date": "2026-12-28"
+        "shares": 13000,
+        "date": "2026-12-30"
       }
     ]
   },
@@ -11741,7 +11711,7 @@
     "asset_type": "stock",
     "unit": "股",
     "etf_count": 1,
-    "max_weight": 2.8866,
+    "max_weight": 2.9398,
     "total_capital": 0,
     "total_shares": 12620868,
     "etfs": [
@@ -11749,10 +11719,10 @@
         "etf_ticker": "00992A",
         "etf_name": "主動群益科技創新",
         "color": "#818cf8",
-        "weight": 2.8866,
+        "weight": 2.9398,
         "capital_yi": 0,
         "shares": 12620868,
-        "date": "2026-12-31"
+        "date": "2026-12-30"
       }
     ]
   },
@@ -11967,6 +11937,27 @@
     ]
   },
   {
+    "ticker": "2464",
+    "name": "盟立",
+    "asset_type": "stock",
+    "unit": "股",
+    "etf_count": 1,
+    "max_weight": 1.16,
+    "total_capital": 0,
+    "total_shares": 496000,
+    "etfs": [
+      {
+        "etf_ticker": "00984A",
+        "etf_name": "主動安聯台灣高息",
+        "color": "#16a34a",
+        "weight": 1.16,
+        "capital_yi": 0,
+        "shares": 496000,
+        "date": "2026-12-30"
+      }
+    ]
+  },
+  {
     "ticker": "2466",
     "name": "冠西電",
     "asset_type": "stock",
@@ -12109,7 +12100,7 @@
         "weight": 0.0,
         "capital_yi": 0,
         "shares": 1000,
-        "date": "2026-12-29"
+        "date": "2026-12-31"
       }
     ]
   },
@@ -12875,7 +12866,7 @@
     "asset_type": "stock",
     "unit": "股",
     "etf_count": 1,
-    "max_weight": 0.718,
+    "max_weight": 0.728,
     "total_capital": 0,
     "total_shares": 140000,
     "etfs": [
@@ -12883,10 +12874,10 @@
         "etf_ticker": "00998A",
         "etf_name": "主動復華金融股息",
         "color": "#ca8a04",
-        "weight": 0.718,
+        "weight": 0.728,
         "capital_yi": 0,
         "shares": 140000,
-        "date": "2026-12-28"
+        "date": "2026-12-30"
       }
     ]
   },
@@ -12938,7 +12929,7 @@
     "asset_type": "stock",
     "unit": "股",
     "etf_count": 1,
-    "max_weight": 1.175,
+    "max_weight": 1.221,
     "total_capital": 0,
     "total_shares": 52000,
     "etfs": [
@@ -12946,10 +12937,10 @@
         "etf_ticker": "00998A",
         "etf_name": "主動復華金融股息",
         "color": "#ca8a04",
-        "weight": 1.175,
+        "weight": 1.221,
         "capital_yi": 0,
         "shares": 52000,
-        "date": "2026-12-28"
+        "date": "2026-12-30"
       }
     ]
   },
@@ -12959,7 +12950,7 @@
     "asset_type": "stock",
     "unit": "股",
     "etf_count": 1,
-    "max_weight": 1.652,
+    "max_weight": 1.693,
     "total_capital": 0,
     "total_shares": 100000,
     "etfs": [
@@ -12967,10 +12958,10 @@
         "etf_ticker": "00998A",
         "etf_name": "主動復華金融股息",
         "color": "#ca8a04",
-        "weight": 1.652,
+        "weight": 1.693,
         "capital_yi": 0,
         "shares": 100000,
-        "date": "2026-12-28"
+        "date": "2026-12-30"
       }
     ]
   },
@@ -12980,7 +12971,7 @@
     "asset_type": "stock",
     "unit": "股",
     "etf_count": 1,
-    "max_weight": 0.731,
+    "max_weight": 0.75,
     "total_capital": 0,
     "total_shares": 130000,
     "etfs": [
@@ -12988,10 +12979,10 @@
         "etf_ticker": "00998A",
         "etf_name": "主動復華金融股息",
         "color": "#ca8a04",
-        "weight": 0.731,
+        "weight": 0.75,
         "capital_yi": 0,
         "shares": 130000,
-        "date": "2026-12-28"
+        "date": "2026-12-30"
       }
     ]
   },
@@ -13001,7 +12992,7 @@
     "asset_type": "stock",
     "unit": "股",
     "etf_count": 1,
-    "max_weight": 1.543,
+    "max_weight": 1.578,
     "total_capital": 0,
     "total_shares": 840000,
     "etfs": [
@@ -13009,10 +13000,10 @@
         "etf_ticker": "00998A",
         "etf_name": "主動復華金融股息",
         "color": "#ca8a04",
-        "weight": 1.543,
+        "weight": 1.578,
         "capital_yi": 0,
         "shares": 840000,
-        "date": "2026-12-28"
+        "date": "2026-12-30"
       }
     ]
   },
@@ -13190,7 +13181,7 @@
     "asset_type": "stock",
     "unit": "股",
     "etf_count": 1,
-    "max_weight": 3.266,
+    "max_weight": 3.272,
     "total_capital": 0,
     "total_shares": 120000,
     "etfs": [
@@ -13198,10 +13189,10 @@
         "etf_ticker": "00998A",
         "etf_name": "主動復華金融股息",
         "color": "#ca8a04",
-        "weight": 3.266,
+        "weight": 3.272,
         "capital_yi": 0,
         "shares": 120000,
-        "date": "2026-12-28"
+        "date": "2026-12-30"
       }
     ]
   },
@@ -13211,7 +13202,7 @@
     "asset_type": "stock",
     "unit": "股",
     "etf_count": 1,
-    "max_weight": 2.007,
+    "max_weight": 2.005,
     "total_capital": 0,
     "total_shares": 450000,
     "etfs": [
@@ -13219,10 +13210,10 @@
         "etf_ticker": "00998A",
         "etf_name": "主動復華金融股息",
         "color": "#ca8a04",
-        "weight": 2.007,
+        "weight": 2.005,
         "capital_yi": 0,
         "shares": 450000,
-        "date": "2026-12-28"
+        "date": "2026-12-30"
       }
     ]
   },
@@ -13232,18 +13223,18 @@
     "asset_type": "stock",
     "unit": "股",
     "etf_count": 1,
-    "max_weight": 3.777,
+    "max_weight": 2.933,
     "total_capital": 0,
-    "total_shares": 90000,
+    "total_shares": 70000,
     "etfs": [
       {
         "etf_ticker": "00998A",
         "etf_name": "主動復華金融股息",
         "color": "#ca8a04",
-        "weight": 3.777,
+        "weight": 2.933,
         "capital_yi": 0,
-        "shares": 90000,
-        "date": "2026-12-28"
+        "shares": 70000,
+        "date": "2026-12-30"
       }
     ]
   },
@@ -13253,7 +13244,7 @@
     "asset_type": "stock",
     "unit": "股",
     "etf_count": 1,
-    "max_weight": 1.366,
+    "max_weight": 1.363,
     "total_capital": 0,
     "total_shares": 25000,
     "etfs": [
@@ -13261,10 +13252,10 @@
         "etf_ticker": "00998A",
         "etf_name": "主動復華金融股息",
         "color": "#ca8a04",
-        "weight": 1.366,
+        "weight": 1.363,
         "capital_yi": 0,
         "shares": 25000,
-        "date": "2026-12-28"
+        "date": "2026-12-30"
       }
     ]
   },
@@ -13306,7 +13297,7 @@
         "weight": 1.352,
         "capital_yi": 0,
         "shares": 30000,
-        "date": "2026-12-28"
+        "date": "2026-12-30"
       }
     ]
   },
@@ -13316,18 +13307,18 @@
     "asset_type": "stock",
     "unit": "股",
     "etf_count": 1,
-    "max_weight": 3.651,
+    "max_weight": 3.158,
     "total_capital": 0,
-    "total_shares": 730000,
+    "total_shares": 630000,
     "etfs": [
       {
         "etf_ticker": "00998A",
         "etf_name": "主動復華金融股息",
         "color": "#ca8a04",
-        "weight": 3.651,
+        "weight": 3.158,
         "capital_yi": 0,
-        "shares": 730000,
-        "date": "2026-12-28"
+        "shares": 630000,
+        "date": "2026-12-30"
       }
     ]
   },
@@ -13337,7 +13328,7 @@
     "asset_type": "stock",
     "unit": "股",
     "etf_count": 1,
-    "max_weight": 4.722,
+    "max_weight": 4.757,
     "total_capital": 0,
     "total_shares": 600000,
     "etfs": [
@@ -13345,10 +13336,10 @@
         "etf_ticker": "00998A",
         "etf_name": "主動復華金融股息",
         "color": "#ca8a04",
-        "weight": 4.722,
+        "weight": 4.757,
         "capital_yi": 0,
         "shares": 600000,
-        "date": "2026-12-28"
+        "date": "2026-12-30"
       }
     ]
   },
@@ -13379,7 +13370,7 @@
     "asset_type": "stock",
     "unit": "股",
     "etf_count": 1,
-    "max_weight": 2.328,
+    "max_weight": 2.293,
     "total_capital": 0,
     "total_shares": 4000,
     "etfs": [
@@ -13387,10 +13378,10 @@
         "etf_ticker": "00998A",
         "etf_name": "主動復華金融股息",
         "color": "#ca8a04",
-        "weight": 2.328,
+        "weight": 2.293,
         "capital_yi": 0,
         "shares": 4000,
-        "date": "2026-12-28"
+        "date": "2026-12-30"
       }
     ]
   },
@@ -13416,33 +13407,12 @@
     ]
   },
   {
-    "ticker": "BNY US",
-    "name": "紐約梅隆銀行",
-    "asset_type": "stock",
-    "unit": "股",
-    "etf_count": 1,
-    "max_weight": 1.014,
-    "total_capital": 0,
-    "total_shares": 14000,
-    "etfs": [
-      {
-        "etf_ticker": "00998A",
-        "etf_name": "主動復華金融股息",
-        "color": "#ca8a04",
-        "weight": 1.014,
-        "capital_yi": 0,
-        "shares": 14000,
-        "date": "2026-12-28"
-      }
-    ]
-  },
-  {
     "ticker": "BOCHGR GA",
     "name": "賽普勒斯銀行控股公開有限公司",
     "asset_type": "stock",
     "unit": "股",
     "etf_count": 1,
-    "max_weight": 3.452,
+    "max_weight": 3.449,
     "total_capital": 0,
     "total_shares": 610000,
     "etfs": [
@@ -13450,10 +13420,10 @@
         "etf_ticker": "00998A",
         "etf_name": "主動復華金融股息",
         "color": "#ca8a04",
-        "weight": 3.452,
+        "weight": 3.449,
         "capital_yi": 0,
         "shares": 610000,
-        "date": "2026-12-28"
+        "date": "2026-12-30"
       }
     ]
   },
@@ -13484,18 +13454,18 @@
     "asset_type": "stock",
     "unit": "股",
     "etf_count": 1,
-    "max_weight": 2.421,
+    "max_weight": 3.486,
     "total_capital": 0,
-    "total_shares": 440000,
+    "total_shares": 640000,
     "etfs": [
       {
         "etf_ticker": "00998A",
         "etf_name": "主動復華金融股息",
         "color": "#ca8a04",
-        "weight": 2.421,
+        "weight": 3.486,
         "capital_yi": 0,
-        "shares": 440000,
-        "date": "2026-12-28"
+        "shares": 640000,
+        "date": "2026-12-30"
       }
     ]
   },
@@ -13526,7 +13496,7 @@
     "asset_type": "stock",
     "unit": "股",
     "etf_count": 1,
-    "max_weight": 0.343,
+    "max_weight": 0.337,
     "total_capital": 0,
     "total_shares": 20000,
     "etfs": [
@@ -13534,10 +13504,10 @@
         "etf_ticker": "00998A",
         "etf_name": "主動復華金融股息",
         "color": "#ca8a04",
-        "weight": 0.343,
+        "weight": 0.337,
         "capital_yi": 0,
         "shares": 20000,
-        "date": "2026-12-28"
+        "date": "2026-12-30"
       }
     ]
   },
@@ -13610,7 +13580,7 @@
     "asset_type": "stock",
     "unit": "股",
     "etf_count": 1,
-    "max_weight": 1.012,
+    "max_weight": 1.013,
     "total_capital": 0,
     "total_shares": 38000,
     "etfs": [
@@ -13618,10 +13588,10 @@
         "etf_ticker": "00998A",
         "etf_name": "主動復華金融股息",
         "color": "#ca8a04",
-        "weight": 1.012,
+        "weight": 1.013,
         "capital_yi": 0,
         "shares": 38000,
-        "date": "2026-12-28"
+        "date": "2026-12-30"
       }
     ]
   },
@@ -13684,7 +13654,7 @@
         "weight": 2.459,
         "capital_yi": 0,
         "shares": 25000,
-        "date": "2026-12-28"
+        "date": "2026-12-30"
       }
     ]
   },
@@ -13694,18 +13664,18 @@
     "asset_type": "stock",
     "unit": "股",
     "etf_count": 1,
-    "max_weight": 1.577,
+    "max_weight": 1.018,
     "total_capital": 0,
-    "total_shares": 60000,
+    "total_shares": 40000,
     "etfs": [
       {
         "etf_ticker": "00998A",
         "etf_name": "主動復華金融股息",
         "color": "#ca8a04",
-        "weight": 1.577,
+        "weight": 1.018,
         "capital_yi": 0,
-        "shares": 60000,
-        "date": "2026-12-28"
+        "shares": 40000,
+        "date": "2026-12-30"
       }
     ]
   },
@@ -13757,7 +13727,7 @@
     "asset_type": "stock",
     "unit": "股",
     "etf_count": 1,
-    "max_weight": 3.567,
+    "max_weight": 3.597,
     "total_capital": 0,
     "total_shares": 1400000,
     "etfs": [
@@ -13765,10 +13735,10 @@
         "etf_ticker": "00998A",
         "etf_name": "主動復華金融股息",
         "color": "#ca8a04",
-        "weight": 3.567,
+        "weight": 3.597,
         "capital_yi": 0,
         "shares": 1400000,
-        "date": "2026-12-28"
+        "date": "2026-12-30"
       }
     ]
   },
@@ -13820,7 +13790,7 @@
     "asset_type": "stock",
     "unit": "股",
     "etf_count": 1,
-    "max_weight": 1.004,
+    "max_weight": 1.002,
     "total_capital": 0,
     "total_shares": 40000,
     "etfs": [
@@ -13828,10 +13798,10 @@
         "etf_ticker": "00998A",
         "etf_name": "主動復華金融股息",
         "color": "#ca8a04",
-        "weight": 1.004,
+        "weight": 1.002,
         "capital_yi": 0,
         "shares": 40000,
-        "date": "2026-12-28"
+        "date": "2026-12-30"
       }
     ]
   },
@@ -13862,7 +13832,7 @@
     "asset_type": "stock",
     "unit": "股",
     "etf_count": 1,
-    "max_weight": 0.998,
+    "max_weight": 1.007,
     "total_capital": 0,
     "total_shares": 26000,
     "etfs": [
@@ -13870,10 +13840,10 @@
         "etf_ticker": "00998A",
         "etf_name": "主動復華金融股息",
         "color": "#ca8a04",
-        "weight": 0.998,
+        "weight": 1.007,
         "capital_yi": 0,
         "shares": 26000,
-        "date": "2026-12-28"
+        "date": "2026-12-30"
       }
     ]
   },
@@ -13946,7 +13916,7 @@
     "asset_type": "stock",
     "unit": "股",
     "etf_count": 1,
-    "max_weight": 2.699,
+    "max_weight": 2.715,
     "total_capital": 0,
     "total_shares": 200000,
     "etfs": [
@@ -13954,10 +13924,10 @@
         "etf_ticker": "00998A",
         "etf_name": "主動復華金融股息",
         "color": "#ca8a04",
-        "weight": 2.699,
+        "weight": 2.715,
         "capital_yi": 0,
         "shares": 200000,
-        "date": "2026-12-28"
+        "date": "2026-12-30"
       }
     ]
   },
@@ -13967,7 +13937,7 @@
     "asset_type": "stock",
     "unit": "股",
     "etf_count": 1,
-    "max_weight": 1.625,
+    "max_weight": 1.618,
     "total_capital": 0,
     "total_shares": 17500,
     "etfs": [
@@ -13975,31 +13945,10 @@
         "etf_ticker": "00998A",
         "etf_name": "主動復華金融股息",
         "color": "#ca8a04",
-        "weight": 1.625,
+        "weight": 1.618,
         "capital_yi": 0,
         "shares": 17500,
-        "date": "2026-12-28"
-      }
-    ]
-  },
-  {
-    "ticker": "ISP IM",
-    "name": "聯合聖保羅銀行",
-    "asset_type": "stock",
-    "unit": "股",
-    "etf_count": 1,
-    "max_weight": 1.107,
-    "total_capital": 0,
-    "total_shares": 350000,
-    "etfs": [
-      {
-        "etf_ticker": "00998A",
-        "etf_name": "主動復華金融股息",
-        "color": "#ca8a04",
-        "weight": 1.107,
-        "capital_yi": 0,
-        "shares": 350000,
-        "date": "2026-12-28"
+        "date": "2026-12-30"
       }
     ]
   },
@@ -14030,18 +13979,18 @@
     "asset_type": "stock",
     "unit": "股",
     "etf_count": 1,
-    "max_weight": 3.355,
+    "max_weight": 4.448,
     "total_capital": 0,
-    "total_shares": 700000,
+    "total_shares": 930000,
     "etfs": [
       {
         "etf_ticker": "00998A",
         "etf_name": "主動復華金融股息",
         "color": "#ca8a04",
-        "weight": 3.355,
+        "weight": 4.448,
         "capital_yi": 0,
-        "shares": 700000,
-        "date": "2026-12-28"
+        "shares": 930000,
+        "date": "2026-12-30"
       }
     ]
   },
@@ -14072,7 +14021,7 @@
     "asset_type": "stock",
     "unit": "股",
     "etf_count": 1,
-    "max_weight": 1.994,
+    "max_weight": 1.977,
     "total_capital": 0,
     "total_shares": 190000,
     "etfs": [
@@ -14080,10 +14029,10 @@
         "etf_ticker": "00998A",
         "etf_name": "主動復華金融股息",
         "color": "#ca8a04",
-        "weight": 1.994,
+        "weight": 1.977,
         "capital_yi": 0,
         "shares": 190000,
-        "date": "2026-12-28"
+        "date": "2026-12-30"
       }
     ]
   },
@@ -14114,7 +14063,7 @@
     "asset_type": "stock",
     "unit": "股",
     "etf_count": 1,
-    "max_weight": 1.168,
+    "max_weight": 1.182,
     "total_capital": 0,
     "total_shares": 20000,
     "etfs": [
@@ -14122,10 +14071,10 @@
         "etf_ticker": "00998A",
         "etf_name": "主動復華金融股息",
         "color": "#ca8a04",
-        "weight": 1.168,
+        "weight": 1.182,
         "capital_yi": 0,
         "shares": 20000,
-        "date": "2026-12-28"
+        "date": "2026-12-30"
       }
     ]
   },
@@ -14135,18 +14084,18 @@
     "asset_type": "stock",
     "unit": "股",
     "etf_count": 1,
-    "max_weight": 6.255,
+    "max_weight": 8.627,
     "total_capital": 0,
-    "total_shares": 680000,
+    "total_shares": 950000,
     "etfs": [
       {
         "etf_ticker": "00998A",
         "etf_name": "主動復華金融股息",
         "color": "#ca8a04",
-        "weight": 6.255,
+        "weight": 8.627,
         "capital_yi": 0,
-        "shares": 680000,
-        "date": "2026-12-28"
+        "shares": 950000,
+        "date": "2026-12-30"
       }
     ]
   },
@@ -14219,18 +14168,18 @@
     "asset_type": "stock",
     "unit": "股",
     "etf_count": 1,
-    "max_weight": 1.6,
+    "max_weight": 2.005,
     "total_capital": 0,
-    "total_shares": 600000,
+    "total_shares": 750000,
     "etfs": [
       {
         "etf_ticker": "00998A",
         "etf_name": "主動復華金融股息",
         "color": "#ca8a04",
-        "weight": 1.6,
+        "weight": 2.005,
         "capital_yi": 0,
-        "shares": 600000,
-        "date": "2026-12-28"
+        "shares": 750000,
+        "date": "2026-12-30"
       }
     ]
   },
@@ -14324,18 +14273,18 @@
     "asset_type": "stock",
     "unit": "股",
     "etf_count": 1,
-    "max_weight": 3.04,
+    "max_weight": 4.415,
     "total_capital": 0,
-    "total_shares": 690000,
+    "total_shares": 1020000,
     "etfs": [
       {
         "etf_ticker": "00998A",
         "etf_name": "主動復華金融股息",
         "color": "#ca8a04",
-        "weight": 3.04,
+        "weight": 4.415,
         "capital_yi": 0,
-        "shares": 690000,
-        "date": "2026-12-28"
+        "shares": 1020000,
+        "date": "2026-12-30"
       }
     ]
   },
@@ -14408,18 +14357,18 @@
     "asset_type": "stock",
     "unit": "股",
     "etf_count": 1,
-    "max_weight": 2.024,
+    "max_weight": 2.987,
     "total_capital": 0,
-    "total_shares": 350000,
+    "total_shares": 530000,
     "etfs": [
       {
         "etf_ticker": "00998A",
         "etf_name": "主動復華金融股息",
         "color": "#ca8a04",
-        "weight": 2.024,
+        "weight": 2.987,
         "capital_yi": 0,
-        "shares": 350000,
-        "date": "2026-12-28"
+        "shares": 530000,
+        "date": "2026-12-30"
       }
     ]
   },
@@ -14513,18 +14462,18 @@
     "asset_type": "stock",
     "unit": "股",
     "etf_count": 1,
-    "max_weight": 4.732,
+    "max_weight": 4.224,
     "total_capital": 0,
-    "total_shares": 950000,
+    "total_shares": 850000,
     "etfs": [
       {
         "etf_ticker": "00998A",
         "etf_name": "主動復華金融股息",
         "color": "#ca8a04",
-        "weight": 4.732,
+        "weight": 4.224,
         "capital_yi": 0,
-        "shares": 950000,
-        "date": "2026-12-28"
+        "shares": 850000,
+        "date": "2026-12-30"
       }
     ]
   },
@@ -14534,7 +14483,7 @@
     "asset_type": "stock",
     "unit": "股",
     "etf_count": 1,
-    "max_weight": 1.499,
+    "max_weight": 1.497,
     "total_capital": 0,
     "total_shares": 7600,
     "etfs": [
@@ -14542,10 +14491,10 @@
         "etf_ticker": "00998A",
         "etf_name": "主動復華金融股息",
         "color": "#ca8a04",
-        "weight": 1.499,
+        "weight": 1.497,
         "capital_yi": 0,
         "shares": 7600,
-        "date": "2026-12-28"
+        "date": "2026-12-30"
       }
     ]
   },
@@ -14639,7 +14588,7 @@
     "asset_type": "stock",
     "unit": "股",
     "etf_count": 1,
-    "max_weight": 7.586,
+    "max_weight": 7.7,
     "total_capital": 0,
     "total_shares": 170000,
     "etfs": [
@@ -14647,10 +14596,10 @@
         "etf_ticker": "00998A",
         "etf_name": "主動復華金融股息",
         "color": "#ca8a04",
-        "weight": 7.586,
+        "weight": 7.7,
         "capital_yi": 0,
         "shares": 170000,
-        "date": "2026-12-28"
+        "date": "2026-12-30"
       }
     ]
   },
@@ -14660,7 +14609,7 @@
     "asset_type": "stock",
     "unit": "股",
     "etf_count": 1,
-    "max_weight": 1.125,
+    "max_weight": 1.124,
     "total_capital": 0,
     "total_shares": 70160,
     "etfs": [
@@ -14668,10 +14617,10 @@
         "etf_ticker": "00998A",
         "etf_name": "主動復華金融股息",
         "color": "#ca8a04",
-        "weight": 1.125,
+        "weight": 1.124,
         "capital_yi": 0,
         "shares": 70160,
-        "date": "2026-12-28"
+        "date": "2026-12-30"
       }
     ]
   },
@@ -14681,7 +14630,7 @@
     "asset_type": "stock",
     "unit": "股",
     "etf_count": 1,
-    "max_weight": 2.28,
+    "max_weight": 2.264,
     "total_capital": 0,
     "total_shares": 10000,
     "etfs": [
@@ -14689,10 +14638,10 @@
         "etf_ticker": "00998A",
         "etf_name": "主動復華金融股息",
         "color": "#ca8a04",
-        "weight": 2.28,
+        "weight": 2.264,
         "capital_yi": 0,
         "shares": 10000,
-        "date": "2026-12-28"
+        "date": "2026-12-30"
       }
     ]
   },
@@ -14702,18 +14651,18 @@
     "asset_type": "stock",
     "unit": "股",
     "etf_count": 1,
-    "max_weight": 1.367,
+    "max_weight": 0.943,
     "total_capital": 0,
-    "total_shares": 25000,
+    "total_shares": 18000,
     "etfs": [
       {
         "etf_ticker": "00998A",
         "etf_name": "主動復華金融股息",
         "color": "#ca8a04",
-        "weight": 1.367,
+        "weight": 0.943,
         "capital_yi": 0,
-        "shares": 25000,
-        "date": "2026-12-28"
+        "shares": 18000,
+        "date": "2026-12-30"
       }
     ]
   },
